@@ -1,0 +1,342 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>PulseWire - Saved Stories</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config" data-stitch-original-src="b0a076167672e086===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#d2bbff',
+        'on-primary': '#3f008e',
+        'primary-hover': '#eaddff',
+        'primary-container': '#7c3aed',
+        'on-primary-container': '#ede0ff',
+        'primary-fixed': '#eaddff',
+        'primary-fixed-dim': '#d2bbff',
+        'on-primary-fixed': '#25005a',
+        'on-primary-fixed-variant': '#5a00c6',
+        'inverse-primary': '#732ee4',
+        'secondary': '#ddb7ff',
+        'on-secondary': '#490080',
+        'secondary-container': '#6f00be',
+        'on-secondary-container': '#d6a9ff',
+        'secondary-fixed': '#f0dbff',
+        'secondary-fixed-dim': '#c7c5d0',
+        'on-secondary-fixed': '#2c0051',
+        'on-secondary-fixed-variant': '#6900b3',
+        'tertiary': '#7bd0ff',
+        'on-tertiary': '#00354a',
+        'tertiary-container': '#006e95',
+        'on-tertiary-container': '#caeaff',
+        'tertiary-fixed': '#c4e7ff',
+        'tertiary-fixed-dim': '#7bd0ff',
+        'on-tertiary-fixed': '#001e2c',
+        'on-tertiary-fixed-variant': '#004c69',
+        'accent': '#7c3aed',
+        'neutral': '#1b1b23',
+        'surface': '#13131b',
+        'on-surface': '#e4e1ed',
+        'on-surface-variant': '#ccc3d8',
+        'surface-dim': '#13131b',
+        'surface-bright': '#393841',
+        'surface-variant': '#4a4455',
+        'surface-tint': '#d2bbff',
+        'surface-container-lowest': '#0d0d15',
+        'surface-container-low': '#1b1b23',
+        'surface-container': '#1f1f27',
+        'surface-container-high': '#292932',
+        'surface-container-highest': '#34343d',
+        'inverse-surface': '#e4e1ed',
+        'inverse-on-surface': '#303038',
+        'background': '#13131b',
+        'on-background': '#e4e1ed',
+        'text-primary': '#e4e1ed',
+        'text-secondary': '#ccc3d8',
+        'text-muted': '#958da1',
+        'border': '#4a4455',
+        'outline': '#958da1',
+        'outline-variant': '#4a4455',
+        'border-subtle': '#1f1f27',
+        'error': '#ffb4ab',
+        'on-error': '#690005',
+        'error-container': '#93000a',
+        'on-error-container': '#ffdad6',
+        'success': '#22c55e',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'unit': '8px',
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '1.2', fontWeight: '700' }],
+        'display-lg-mobile': ['36px', { lineHeight: '1.25', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '1.25', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '1.25', fontWeight: '600' }],
+        'headline-sm': ['24px', { lineHeight: '1.3', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '1.3', fontWeight: '600' }],
+        'body-md': ['16px', { lineHeight: '1.5', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '1.5', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '1.5', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'fast': '150ms',
+        'standard': '250ms',
+      },
+      transitionTimingFunction: {
+        'fast': 'ease-out',
+        'standard': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+<style>
+      .material-symbols-outlined {
+        display: inline-block;
+        width: 1em;
+        height: 1em;
+        line-height: 1 !important;
+        box-sizing: content-box;
+        overflow: hidden;
+        white-space: nowrap;
+        direction: ltr;
+        vertical-align: middle;
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body antialiased min-h-screen pb-32">
+<!-- Contextual Detail Header -->
+<header class="sticky top-0 z-50 bg-surface/60 backdrop-blur-xl border-b border-outline-variant/10">
+  <div class="flex items-center justify-between px-6 py-4 max-w-2xl mx-auto">
+    <a href="../profile/Profile.html" class="p-2 -ml-2 hover:bg-surface-container-highest rounded-full transition-colors flex items-center justify-center" aria-label="Back to Profile">
+      <span class="material-symbols-outlined text-on-surface" data-icon="arrow_back">arrow_back</span>
+    </a>
+    <h1 class="font-headline text-lg font-bold tracking-tight text-on-surface">Saved Stories</h1>
+    <button type="button" class="p-2 -mr-2 hover:bg-surface-container-highest rounded-full transition-colors flex items-center justify-center" aria-label="Offline status">
+      <span class="material-symbols-outlined text-tertiary" data-icon="download_done">download_done</span>
+    </button>
+  </div>
+</header>
+
+<main class="max-w-2xl mx-auto px-6 pt-6 flex flex-col gap-6">
+  <!-- Storage & Cache Banner -->
+  <section class="bg-surface-container rounded-lg p-4 border border-outline-variant/15 flex items-center justify-between gap-4">
+    <div class="flex items-center gap-3">
+      <div class="w-10 h-10 rounded-full bg-tertiary/15 flex items-center justify-center flex-shrink-0">
+        <span class="material-symbols-outlined text-tertiary text-xl" data-icon="offline_pin">offline_pin</span>
+      </div>
+      <div>
+        <p class="text-sm font-semibold text-on-surface tabular-nums">12 Offline • 48 Saved</p>
+        <p class="text-xs text-on-surface-variant tabular-nums">48 MB cached on device</p>
+      </div>
+    </div>
+    <button type="button" class="px-4 py-2 rounded-full bg-surface-container-highest text-on-surface text-xs font-semibold hover:bg-surface-variant transition-colors flex-shrink-0">
+      Sync Now
+    </button>
+  </section>
+
+  <!-- Filter Chips -->
+  <div class="flex overflow-x-auto gap-2.5 hide-scrollbar -mx-6 px-6">
+    <button type="button" data-filter="all" class="filter-chip flex-shrink-0 px-5 py-2 rounded-full bg-primary text-on-primary font-semibold text-xs">All</button>
+    <button type="button" data-filter="offline" class="filter-chip flex-shrink-0 px-5 py-2 rounded-full bg-surface-container-highest text-on-surface-variant font-medium text-xs hover:bg-surface-variant transition-colors">Offline Ready</button>
+    <button type="button" data-filter="tech" class="filter-chip flex-shrink-0 px-5 py-2 rounded-full bg-surface-container-highest text-on-surface-variant font-medium text-xs hover:bg-surface-variant transition-colors">Tech &amp; AI</button>
+    <button type="button" data-filter="markets" class="filter-chip flex-shrink-0 px-5 py-2 rounded-full bg-surface-container-highest text-on-surface-variant font-medium text-xs hover:bg-surface-variant transition-colors">Markets</button>
+    <button type="button" data-filter="climate" class="filter-chip flex-shrink-0 px-5 py-2 rounded-full bg-surface-container-highest text-on-surface-variant font-medium text-xs hover:bg-surface-variant transition-colors">Climate</button>
+  </div>
+
+  <!-- Saved Story Cards -->
+  <section id="saved-list" class="flex flex-col gap-4">
+    <!-- Story 1 -->
+    <article data-tags="offline tech" class="saved-card bg-surface-container rounded-lg p-3.5 border border-outline-variant/15 flex items-center gap-4">
+      <a href="../article-reader/ArticleReader.html" class="w-20 h-20 rounded-DEFAULT overflow-hidden flex-shrink-0 bg-surface-container-high block">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCLEwn3wmSWPVBODNlMecTApJgumX_pFg48C_PjLFyGrcbCz75kGc8RGhywVpVVECTmIIlK81vgqLdmYEWJb9prrphSV390MDd3ljr0EKbHT85OWmAtet64pXHSX3ox3UkTNwhY095Omm8knNjkr3ZNLXe4Q62f1FNIEUkxFe--mq88h7soVPIR2-vWdULCw8NEp_NPxWwFJC7XIOfnFSuO19QJK1bj7yCqKS_J-iSAOfdqUXVYCsRZlQ" alt="Silicon Shift photonic corridor" class="w-full h-full object-cover" data-stitch-original-src="a98b7b41d0fc6aee===../../images/news_feed_hero.jpg">
+      </a>
+      <div class="flex-1 min-w-0 flex flex-col gap-1">
+        <div class="flex items-center gap-2">
+          <span class="text-[10px] font-bold tracking-widest text-tertiary uppercase">Tech &amp; AI</span>
+          <span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-[10px] font-medium text-on-surface-variant">Offline</span>
+        </div>
+        <a href="../article-reader/ArticleReader.html" class="font-headline text-base font-bold text-on-surface leading-snug hover:text-primary transition-colors">
+          Silicon Shift: Photonic Chips
+        </a>
+        <p class="text-xs text-on-surface-variant tabular-nums">4 min read • Saved today</p>
+      </div>
+      <button type="button" class="remove-bookmark p-2 rounded-full hover:bg-surface-container-highest text-primary flex-shrink-0" aria-label="Remove bookmark">
+        <span class="material-symbols-outlined text-xl" data-icon="bookmark" style="font-variation-settings: &#39;FILL&#39; 1;">bookmark</span>
+      </button>
+    </article>
+
+    <!-- Story 2 -->
+    <article data-tags="offline markets" class="saved-card bg-surface-container rounded-lg p-3.5 border border-outline-variant/15 flex items-center gap-4">
+      <a href="../article-reader/ArticleReader.html" class="w-20 h-20 rounded-DEFAULT overflow-hidden flex-shrink-0 bg-surface-container-high block">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCHiZvgKyUD3CFS-eG3INB_tVVy_6hu3wkCxLbDd_-ZqW_ZCK8_eZB09KVyz35EJUumAIDrJxgRj8m1ISYEiq16LZykLPyw6Iq-KO6TEsu8Ib6auWz7GO5ihnkQt9wjnGL8aVTMvb8WPzDNnS4T0wK-ZcEO90YQlmiBbDmKtO7lKwVcc12I9H9kAmvAsu27sdNK-ne68iKi8e2ZAzj9q4ux4VFXoaII78vxfVhBRBcXqS6BxgoDSqVPy7F6rjlT" alt="Financial trading terminal" class="w-full h-full object-cover" data-stitch-original-src="4dbe72bee9d6853e===../../images/news_masonry_markets.jpg">
+      </a>
+      <div class="flex-1 min-w-0 flex flex-col gap-1">
+        <div class="flex items-center gap-2">
+          <span class="text-[10px] font-bold tracking-widest text-primary uppercase">Markets</span>
+          <span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-[10px] font-medium text-on-surface-variant">Offline</span>
+        </div>
+        <a href="../article-reader/ArticleReader.html" class="font-headline text-base font-bold text-on-surface leading-snug hover:text-primary transition-colors">
+          Chipmaker Surge Lifts Asia Tech
+        </a>
+        <p class="text-xs text-on-surface-variant tabular-nums">3 min read • Saved yesterday</p>
+      </div>
+      <button type="button" class="remove-bookmark p-2 rounded-full hover:bg-surface-container-highest text-primary flex-shrink-0" aria-label="Remove bookmark">
+        <span class="material-symbols-outlined text-xl" data-icon="bookmark" style="font-variation-settings: &#39;FILL&#39; 1;">bookmark</span>
+      </button>
+    </article>
+
+    <!-- Story 3 -->
+    <article data-tags="world" class="saved-card bg-surface-container rounded-lg p-3.5 border border-outline-variant/15 flex items-center gap-4">
+      <a href="../article-reader/ArticleReader.html" class="w-20 h-20 rounded-DEFAULT overflow-hidden flex-shrink-0 bg-surface-container-high block">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZcCew5UUp2_npJXciH8CO35WoUfVUOhpTAHKc3kV4k5KMagouLhSNIgrKjMYv-iAmVzjYFEOCwI_f18zaLmwKzOkks4u9ulnlXxOIB7-tKMxDGEAJrxTWV3qaRGM8J66Czh0yoKd7fmD76kRHFi-4CHEzo4BjsP10Xcp0pHc32gDJreGzL-4Yoi0w6T43W_5m0OvDCxhylHnZj3qbis42diex13kqb6xh5ZowdOefMEUXn3o2cU4QyBwcpg" alt="Rainy city skyline" class="w-full h-full object-cover" data-stitch-original-src="14191296ec351357===../../images/news_masonry_world.jpg">
+      </a>
+      <div class="flex-1 min-w-0 flex flex-col gap-1">
+        <div class="flex items-center gap-2">
+          <span class="text-[10px] font-bold tracking-widest text-on-surface-variant uppercase">World</span>
+        </div>
+        <a href="../article-reader/ArticleReader.html" class="font-headline text-base font-bold text-on-surface leading-snug hover:text-primary transition-colors">
+          Gridlock at Dawn: Transit Talks
+        </a>
+        <p class="text-xs text-on-surface-variant tabular-nums">5 min read • Saved 2d ago</p>
+      </div>
+      <button type="button" class="remove-bookmark p-2 rounded-full hover:bg-surface-container-highest text-primary flex-shrink-0" aria-label="Remove bookmark">
+        <span class="material-symbols-outlined text-xl" data-icon="bookmark" style="font-variation-settings: &#39;FILL&#39; 1;">bookmark</span>
+      </button>
+    </article>
+
+    <!-- Story 4 -->
+    <article data-tags="offline climate" class="saved-card bg-surface-container rounded-lg p-3.5 border border-outline-variant/15 flex items-center gap-4">
+      <a href="../article-reader/ArticleReader.html" class="w-20 h-20 rounded-DEFAULT overflow-hidden flex-shrink-0 bg-surface-container-high block">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAn62nLzsEvRSxzD5rAHQugqnO8Ibz4JMy0jXN29zwV00vErNuieJfmAYP_nQsey9120OLEuLymdBO8oDhMT4Rq64PGFkz5C9BCi111Wss0dDarBoB7P_fWzX4kSEshZ7phC-6iLjFF1qP6vQHDhbPsFcgner0UobMg1M1X3vdv52fyDJXXVafbxOPrdDkCyA0q-wbI3lMrmGIYbCk_lKDT6HaG9IoxkDFT85RTTBfFdIrPWeYx4I9IRJ55W8o-qg" alt="Offshore wind turbines" class="w-full h-full object-cover" data-stitch-original-src="b6db6ae889105560===../../images/news_masonry_climate.jpg">
+      </a>
+      <div class="flex-1 min-w-0 flex flex-col gap-1">
+        <div class="flex items-center gap-2">
+          <span class="text-[10px] font-bold tracking-widest text-tertiary uppercase">Climate</span>
+          <span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-[10px] font-medium text-on-surface-variant">Offline</span>
+        </div>
+        <a href="../article-reader/ArticleReader.html" class="font-headline text-base font-bold text-on-surface leading-snug hover:text-primary transition-colors">
+          Metro Energy Grid Hits Milestone
+        </a>
+        <p class="text-xs text-on-surface-variant tabular-nums">6 min read • Saved 3d ago</p>
+      </div>
+      <button type="button" class="remove-bookmark p-2 rounded-full hover:bg-surface-container-highest text-primary flex-shrink-0" aria-label="Remove bookmark">
+        <span class="material-symbols-outlined text-xl" data-icon="bookmark" style="font-variation-settings: &#39;FILL&#39; 1;">bookmark</span>
+      </button>
+    </article>
+
+    <!-- Story 5 -->
+    <article data-tags="tech" class="saved-card bg-surface-container rounded-lg p-3.5 border border-outline-variant/15 flex items-center gap-4">
+      <a href="../article-reader/ArticleReader.html" class="w-20 h-20 rounded-DEFAULT overflow-hidden flex-shrink-0 bg-surface-container-high block">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCD9PRd1o0uMRc3ERZ9kRC75nXZv2ljMC1qxCd2tcrrz6Z8590HIYv5BpCTMVIc7XScwegLU8DB4glrf6kQmv_sshrx_Me4YD4TG_rc6pr5JfSkLq8CcbIRVmF-76qjtIKys4p7j8CqVtCwFSOsd_ptJl3-ubIswynzi4ZyvsU6CHb8ePfoZwilkfMT3jQvuF8piVfFELf9B59aeAeqwFwW0IHHwrSIJeRCRZVtpNa84vLtSgf6bHuS4KM26TI" alt="Modern newsroom desk" class="w-full h-full object-cover" data-stitch-original-src="0db6ae94d08d3ec8===../../images/news_briefing_hero.jpg">
+      </a>
+      <div class="flex-1 min-w-0 flex flex-col gap-1">
+        <div class="flex items-center gap-2">
+          <span class="text-[10px] font-bold tracking-widest text-primary uppercase">Daily Digest</span>
+        </div>
+        <a href="../article-reader/ArticleReader.html" class="font-headline text-base font-bold text-on-surface leading-snug hover:text-primary transition-colors">
+          The 5-Minute Morning Brief
+        </a>
+        <p class="text-xs text-on-surface-variant tabular-nums">5 min read • Saved 4d ago</p>
+      </div>
+      <button type="button" class="remove-bookmark p-2 rounded-full hover:bg-surface-container-highest text-primary flex-shrink-0" aria-label="Remove bookmark">
+        <span class="material-symbols-outlined text-xl" data-icon="bookmark" style="font-variation-settings: &#39;FILL&#39; 1;">bookmark</span>
+      </button>
+    </article>
+  </section>
+</main>
+
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-md bg-surface-container-low/70 backdrop-blur-2xl border border-outline-variant/20 rounded-full px-8 py-4 z-50 shadow-2xl flex justify-between items-center">
+  <a class="flex flex-col items-center gap-1 group" href="../ac654067009c49d993af12bbd3971747/index.html">
+    <span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors" data-icon="newspaper">newspaper</span>
+    <span class="text-[10px] font-medium text-on-surface-variant group-hover:text-primary tracking-wide">Feed</span>
+  </a>
+  <a class="flex flex-col items-center gap-1 group" href="../fc5f1087d4e6417594023bcdac2741c1/index.html">
+    <span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors" data-icon="explore">explore</span>
+    <span class="text-[10px] font-medium text-on-surface-variant group-hover:text-primary tracking-wide">Discover</span>
+  </a>
+  <a class="flex flex-col items-center gap-1 group" href="../profile/Profile.html">
+    <span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors" data-icon="person">person</span>
+    <span class="text-[10px] font-medium text-on-surface-variant group-hover:text-primary tracking-wide">Profile</span>
+  </a>
+</nav>
+
+<script>
+  document.querySelectorAll('.filter-chip').forEach(function(chip) {
+    chip.addEventListener('click', function() {
+      var filter = chip.getAttribute('data-filter');
+      document.querySelectorAll('.filter-chip').forEach(function(c) {
+        c.classList.remove('bg-primary', 'text-on-primary', 'font-semibold');
+        c.classList.add('bg-surface-container-highest', 'text-on-surface-variant', 'font-medium');
+      });
+      chip.classList.remove('bg-surface-container-highest', 'text-on-surface-variant', 'font-medium');
+      chip.classList.add('bg-primary', 'text-on-primary', 'font-semibold');
+
+      document.querySelectorAll('.saved-card').forEach(function(card) {
+        var tags = (card.getAttribute('data-tags') || '').split(' ');
+        if (filter === 'all' || tags.indexOf(filter) !== -1) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    });
+  });
+
+  document.querySelectorAll('.remove-bookmark').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      var icon = btn.querySelector('.material-symbols-outlined');
+      var filled = icon.style.fontVariationSettings.indexOf('1') !== -1;
+      if (filled) {
+        icon.style.fontVariationSettings = "'FILL' 0";
+        btn.classList.remove('text-primary');
+        btn.classList.add('text-on-surface-variant');
+      } else {
+        icon.style.fontVariationSettings = "'FILL' 1";
+        btn.classList.remove('text-on-surface-variant');
+        btn.classList.add('text-primary');
+      }
+    });
+  });
+</script>
+
+
+</body></html>

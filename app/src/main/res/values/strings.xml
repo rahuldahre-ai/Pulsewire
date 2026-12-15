@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PulseWire</string>
+    <string name="nav_feed">Feed</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_profile">Profile</string>
+    <string name="action_read_story">Read Story</string>
+    <string name="action_listen">Listen</string>
+    <string name="action_like">Like</string>
+    <string name="action_save">Save</string>
+    <string name="action_share">Share</string>
+    <string name="search_placeholder">Search headlines, topics, reporters…</string>
+    <string name="section_breaking_trending">Breaking &amp; Trending</string>
+    <string name="section_morning_briefing">Morning Briefing</string>
+    <string name="see_all">See All</string>
+    <string name="live_briefing">Live Briefing</string>
+    <string name="read_full_transcript">Read Full Transcript</string>
+    <string name="up_next">Up Next</string>
+    <string name="saved_stories">Saved Stories</string>
+    <string name="sync_now">Sync Now</string>
+    <string name="key_takeaways">Key Takeaways</string>
+    <string name="related_coverage">Related Coverage</string>
+    <string name="discover_more">Discover More</string>
+    <string name="followed_beats">Followed Beats</string>
+    <string name="briefings_alerts">Briefings &amp; Alerts</string>
+    <string name="account">Account</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="open_original_story">Open Original Story</string>
+    <string name="live_wire">Live Wire</string>
+    <string name="offline_fallback">Offline Mode</string>
+    <string name="refresh_news">Refresh</string>
+    <string name="breaking_badge">BREAKING</string>
+    <string name="paused_badge">PAUSED</string>
+</resources>

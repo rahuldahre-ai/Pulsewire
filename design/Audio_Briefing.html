@@ -1,0 +1,295 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>PulseWire - Audio Briefing</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config" data-stitch-original-src="b0a076167672e086===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#d2bbff',
+        'on-primary': '#3f008e',
+        'primary-hover': '#eaddff',
+        'primary-container': '#7c3aed',
+        'on-primary-container': '#ede0ff',
+        'primary-fixed': '#eaddff',
+        'primary-fixed-dim': '#d2bbff',
+        'on-primary-fixed': '#25005a',
+        'on-primary-fixed-variant': '#5a00c6',
+        'inverse-primary': '#732ee4',
+        'secondary': '#ddb7ff',
+        'on-secondary': '#490080',
+        'secondary-container': '#6f00be',
+        'on-secondary-container': '#d6a9ff',
+        'secondary-fixed': '#f0dbff',
+        'secondary-fixed-dim': '#c7c5d0',
+        'on-secondary-fixed': '#2c0051',
+        'on-secondary-fixed-variant': '#6900b3',
+        'tertiary': '#7bd0ff',
+        'on-tertiary': '#00354a',
+        'tertiary-container': '#006e95',
+        'on-tertiary-container': '#caeaff',
+        'tertiary-fixed': '#c4e7ff',
+        'tertiary-fixed-dim': '#7bd0ff',
+        'on-tertiary-fixed': '#001e2c',
+        'on-tertiary-fixed-variant': '#004c69',
+        'accent': '#7c3aed',
+        'neutral': '#1b1b23',
+        'surface': '#13131b',
+        'on-surface': '#e4e1ed',
+        'on-surface-variant': '#ccc3d8',
+        'surface-dim': '#13131b',
+        'surface-bright': '#393841',
+        'surface-variant': '#4a4455',
+        'surface-tint': '#d2bbff',
+        'surface-container-lowest': '#0d0d15',
+        'surface-container-low': '#1b1b23',
+        'surface-container': '#1f1f27',
+        'surface-container-high': '#292932',
+        'surface-container-highest': '#34343d',
+        'inverse-surface': '#e4e1ed',
+        'inverse-on-surface': '#303038',
+        'background': '#13131b',
+        'on-background': '#e4e1ed',
+        'text-primary': '#e4e1ed',
+        'text-secondary': '#ccc3d8',
+        'text-muted': '#958da1',
+        'border': '#4a4455',
+        'outline': '#958da1',
+        'outline-variant': '#4a4455',
+        'border-subtle': '#1f1f27',
+        'error': '#ffb4ab',
+        'on-error': '#690005',
+        'error-container': '#93000a',
+        'on-error-container': '#ffdad6',
+        'success': '#22c55e',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'unit': '8px',
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '1.2', fontWeight: '700' }],
+        'display-lg-mobile': ['36px', { lineHeight: '1.25', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '1.25', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '1.25', fontWeight: '600' }],
+        'headline-sm': ['24px', { lineHeight: '1.3', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '1.3', fontWeight: '600' }],
+        'body-md': ['16px', { lineHeight: '1.5', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '1.5', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '1.5', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'fast': '150ms',
+        'standard': '250ms',
+      },
+      transitionTimingFunction: {
+        'fast': 'ease-out',
+        'standard': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+<style>
+      .material-symbols-outlined {
+        display: inline-block;
+        width: 1em;
+        height: 1em;
+        line-height: 1 !important;
+        box-sizing: content-box;
+        overflow: hidden;
+        white-space: nowrap;
+        direction: ltr;
+        vertical-align: middle;
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .neon-glow {
+        box-shadow: 0 0 24px rgba(124, 58, 237, 0.35);
+      }
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body antialiased min-h-screen pb-32">
+<!-- Contextual Player Header -->
+<header class="sticky top-0 z-50 bg-surface/60 backdrop-blur-xl border-b border-outline-variant/10">
+  <div class="flex items-center justify-between px-6 py-4 max-w-2xl mx-auto">
+    <a href="../ac654067009c49d993af12bbd3971747/index.html" class="p-2 -ml-2 hover:bg-surface-container-highest rounded-full transition-colors flex items-center justify-center" aria-label="Back to Feed">
+      <span class="material-symbols-outlined text-on-surface" data-icon="arrow_back">arrow_back</span>
+    </a>
+    <span class="text-xs font-semibold tracking-widest text-tertiary uppercase">Live Briefing</span>
+    <button id="speed-btn" type="button" class="px-3 py-1 rounded-full bg-surface-container-highest text-on-surface text-xs font-semibold tabular-nums hover:bg-surface-variant transition-colors">
+      1.0x
+    </button>
+  </div>
+</header>
+
+<main class="max-w-2xl mx-auto px-6 pt-6 flex flex-col gap-7">
+  <!-- Briefing Cover -->
+  <section class="flex flex-col items-center gap-5">
+    <div class="w-full aspect-square max-w-[300px] rounded-lg overflow-hidden bg-surface-container border border-outline-variant/20 shadow-2xl relative">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCD9PRd1o0uMRc3ERZ9kRC75nXZv2ljMC1qxCd2tcrrz6Z8590HIYv5BpCTMVIc7XScwegLU8DB4glrf6kQmv_sshrx_Me4YD4TG_rc6pr5JfSkLq8CcbIRVmF-76qjtIKys4p7j8CqVtCwFSOsd_ptJl3-ubIswynzi4ZyvsU6CHb8ePfoZwilkfMT3jQvuF8piVfFELf9B59aeAeqwFwW0IHHwrSIJeRCRZVtpNa84vLtSgf6bHuS4KM26TI" alt="Morning newsroom desk" class="w-full h-full object-cover" data-stitch-original-src="0db6ae94d08d3ec8===../../images/news_briefing_hero.jpg">
+      <div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-transparent"></div>
+      <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between">
+        <span class="px-3 py-1 rounded-full bg-surface-container-lowest/85 border border-tertiary/30 text-[10px] font-bold tracking-widest text-tertiary uppercase">Episode 42</span>
+        <span class="text-xs text-on-surface font-medium tabular-nums">05:00</span>
+      </div>
+    </div>
+
+    <!-- Track Title & Host -->
+    <div class="text-center flex flex-col gap-1.5">
+      <h1 class="font-headline text-2xl font-bold text-on-surface leading-tight text-balance">
+        The 5-Minute Morning Brief
+      </h1>
+      <p class="text-sm text-on-surface-variant">
+        Tech &amp; Markets • Narrated by Elena Vance
+      </p>
+    </div>
+  </section>
+
+  <!-- Scrubber & Transport Controls -->
+  <section class="bg-surface-container rounded-lg p-5 border border-outline-variant/15 flex flex-col gap-5">
+    <!-- Progress Bar -->
+    <div class="flex flex-col gap-2">
+      <div class="w-full h-1.5 rounded-full bg-surface-container-highest overflow-hidden">
+        <div class="w-1/4 h-full rounded-full bg-primary"></div>
+      </div>
+      <div class="flex items-center justify-between text-xs text-on-surface-variant tabular-nums">
+        <span>01:18</span>
+        <span>05:00</span>
+      </div>
+    </div>
+
+    <!-- Transport Buttons -->
+    <div class="flex items-center justify-center gap-8">
+      <button type="button" class="p-2.5 rounded-full hover:bg-surface-container-highest text-on-surface transition-colors" aria-label="Rewind 10 seconds">
+        <span class="material-symbols-outlined text-2xl" data-icon="replay_10">replay_10</span>
+      </button>
+      <button id="main-play-btn" type="button" class="w-16 h-16 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center neon-glow transition-transform active:scale-95" aria-label="Play or pause">
+        <span id="main-play-icon" class="material-symbols-outlined text-3xl" data-icon="pause" style="font-variation-settings: &#39;FILL&#39; 1;">pause</span>
+      </button>
+      <button type="button" class="p-2.5 rounded-full hover:bg-surface-container-highest text-on-surface transition-colors" aria-label="Forward 30 seconds">
+        <span class="material-symbols-outlined text-2xl" data-icon="forward_30">forward_30</span>
+      </button>
+    </div>
+
+    <!-- Transcript Link -->
+    <div class="flex justify-center pt-1">
+      <a href="../article-reader/ArticleReader.html" class="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-surface-container-high border border-outline-variant/20 text-xs font-semibold text-on-surface hover:text-primary transition-colors">
+        <span class="material-symbols-outlined text-sm" data-icon="article">article</span>
+        Read Full Transcript
+      </a>
+    </div>
+  </section>
+
+  <!-- Up Next Queue -->
+  <section class="flex flex-col gap-3">
+    <div class="flex items-center justify-between">
+      <h2 class="font-headline text-lg font-semibold text-on-surface">Up Next</h2>
+      <span class="text-xs text-on-surface-variant tabular-nums">3 dispatches</span>
+    </div>
+
+    <div class="bg-surface-container rounded-lg divide-y divide-outline-variant/15 border border-outline-variant/10">
+      <a href="../article-reader/ArticleReader.html" class="flex items-center justify-between p-4 gap-3 hover:bg-surface-container-high transition-colors rounded-t-lg">
+        <div class="flex items-center gap-3 min-w-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCLEwn3wmSWPVBODNlMecTApJgumX_pFg48C_PjLFyGrcbCz75kGc8RGhywVpVVECTmIIlK81vgqLdmYEWJb9prrphSV390MDd3ljr0EKbHT85OWmAtet64pXHSX3ox3UkTNwhY095Omm8knNjkr3ZNLXe4Q62f1FNIEUkxFe--mq88h7soVPIR2-vWdULCw8NEp_NPxWwFJC7XIOfnFSuO19QJK1bj7yCqKS_J-iSAOfdqUXVYCsRZlQ" alt="Silicon Shift" class="w-11 h-11 rounded-DEFAULT object-cover flex-shrink-0" data-stitch-original-src="a98b7b41d0fc6aee===../../images/news_feed_hero.jpg">
+          <div class="min-w-0">
+            <p class="text-sm font-semibold text-on-surface truncate">Silicon Shift: Photonic Chips</p>
+            <p class="text-xs text-on-surface-variant">Tech • Elena Vance</p>
+          </div>
+        </div>
+        <span class="text-xs text-on-surface-variant tabular-nums flex-shrink-0">03:42</span>
+      </a>
+
+      <a href="../article-reader/ArticleReader.html" class="flex items-center justify-between p-4 gap-3 hover:bg-surface-container-high transition-colors">
+        <div class="flex items-center gap-3 min-w-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCHiZvgKyUD3CFS-eG3INB_tVVy_6hu3wkCxLbDd_-ZqW_ZCK8_eZB09KVyz35EJUumAIDrJxgRj8m1ISYEiq16LZykLPyw6Iq-KO6TEsu8Ib6auWz7GO5ihnkQt9wjnGL8aVTMvb8WPzDNnS4T0wK-ZcEO90YQlmiBbDmKtO7lKwVcc12I9H9kAmvAsu27sdNK-ne68iKi8e2ZAzj9q4ux4VFXoaII78vxfVhBRBcXqS6BxgoDSqVPy7F6rjlT" alt="Chipmaker Surge" class="w-11 h-11 rounded-DEFAULT object-cover flex-shrink-0" data-stitch-original-src="4dbe72bee9d6853e===../../images/news_masonry_markets.jpg">
+          <div class="min-w-0">
+            <p class="text-sm font-semibold text-on-surface truncate">Chipmaker Surge Lifts Markets</p>
+            <p class="text-xs text-on-surface-variant">Markets • Marcus Chen</p>
+          </div>
+        </div>
+        <span class="text-xs text-on-surface-variant tabular-nums flex-shrink-0">02:55</span>
+      </a>
+
+      <a href="../article-reader/ArticleReader.html" class="flex items-center justify-between p-4 gap-3 hover:bg-surface-container-high transition-colors rounded-b-lg">
+        <div class="flex items-center gap-3 min-w-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAn62nLzsEvRSxzD5rAHQugqnO8Ibz4JMy0jXN29zwV00vErNuieJfmAYP_nQsey9120OLEuLymdBO8oDhMT4Rq64PGFkz5C9BCi111Wss0dDarBoB7P_fWzX4kSEshZ7phC-6iLjFF1qP6vQHDhbPsFcgner0UobMg1M1X3vdv52fyDJXXVafbxOPrdDkCyA0q-wbI3lMrmGIYbCk_lKDT6HaG9IoxkDFT85RTTBfFdIrPWeYx4I9IRJ55W8o-qg" alt="Metro Energy Grid" class="w-11 h-11 rounded-DEFAULT object-cover flex-shrink-0" data-stitch-original-src="b6db6ae889105560===../../images/news_masonry_climate.jpg">
+          <div class="min-w-0">
+            <p class="text-sm font-semibold text-on-surface truncate">Metro Energy Grid Milestone</p>
+            <p class="text-xs text-on-surface-variant">Climate • Priya Nair</p>
+          </div>
+        </div>
+        <span class="text-xs text-on-surface-variant tabular-nums flex-shrink-0">04:10</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-md bg-surface-container-low/70 backdrop-blur-2xl border border-outline-variant/20 rounded-full px-8 py-4 z-50 shadow-2xl flex justify-between items-center">
+  <a class="flex flex-col items-center gap-1 group" href="../ac654067009c49d993af12bbd3971747/index.html">
+    <span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors" data-icon="newspaper">newspaper</span>
+    <span class="text-[10px] font-medium text-on-surface-variant group-hover:text-primary tracking-wide">Feed</span>
+  </a>
+  <a class="flex flex-col items-center gap-1 group" href="../fc5f1087d4e6417594023bcdac2741c1/index.html">
+    <span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors" data-icon="explore">explore</span>
+    <span class="text-[10px] font-medium text-on-surface-variant group-hover:text-primary tracking-wide">Discover</span>
+  </a>
+  <a class="flex flex-col items-center gap-1 group" href="../profile/Profile.html">
+    <span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors" data-icon="person">person</span>
+    <span class="text-[10px] font-medium text-on-surface-variant group-hover:text-primary tracking-wide">Profile</span>
+  </a>
+</nav>
+
+<script>
+  var playBtn = document.getElementById('main-play-btn');
+  var playIcon = document.getElementById('main-play-icon');
+  if (playBtn && playIcon) {
+    var playing = true;
+    playBtn.addEventListener('click', function() {
+      playing = !playing;
+      playIcon.textContent = playing ? 'pause' : 'play_arrow';
+    });
+  }
+
+  var speedBtn = document.getElementById('speed-btn');
+  if (speedBtn) {
+    var speeds = ['1.0x', '1.25x', '1.5x', '2.0x'];
+    var idx = 0;
+    speedBtn.addEventListener('click', function() {
+      idx = (idx + 1) % speeds.length;
+      speedBtn.textContent = speeds[idx];
+    });
+  }
+</script>
+
+
+</body></html>

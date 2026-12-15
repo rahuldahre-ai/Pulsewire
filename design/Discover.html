@@ -1,0 +1,299 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config" data-stitch-original-src="b0a076167672e086===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#d2bbff',
+        'on-primary': '#3f008e',
+        'primary-hover': '#eaddff',
+        'primary-container': '#7c3aed',
+        'on-primary-container': '#ede0ff',
+        'primary-fixed': '#eaddff',
+        'primary-fixed-dim': '#d2bbff',
+        'on-primary-fixed': '#25005a',
+        'on-primary-fixed-variant': '#5a00c6',
+        'inverse-primary': '#732ee4',
+        'secondary': '#ddb7ff',
+        'on-secondary': '#490080',
+        'secondary-container': '#6f00be',
+        'on-secondary-container': '#d6a9ff',
+        'secondary-fixed': '#f0dbff',
+        'secondary-fixed-dim': '#c7c5d0',
+        'on-secondary-fixed': '#2c0051',
+        'on-secondary-fixed-variant': '#6900b3',
+        'tertiary': '#7bd0ff',
+        'on-tertiary': '#00354a',
+        'tertiary-container': '#006e95',
+        'on-tertiary-container': '#caeaff',
+        'tertiary-fixed': '#c4e7ff',
+        'tertiary-fixed-dim': '#7bd0ff',
+        'on-tertiary-fixed': '#001e2c',
+        'on-tertiary-fixed-variant': '#004c69',
+        'accent': '#7c3aed',
+        'neutral': '#1b1b23',
+        'surface': '#13131b',
+        'on-surface': '#e4e1ed',
+        'on-surface-variant': '#ccc3d8',
+        'surface-dim': '#13131b',
+        'surface-bright': '#393841',
+        'surface-variant': '#4a4455',
+        'surface-tint': '#d2bbff',
+        'surface-container-lowest': '#0d0d15',
+        'surface-container-low': '#1b1b23',
+        'surface-container': '#1f1f27',
+        'surface-container-high': '#292932',
+        'surface-container-highest': '#34343d',
+        'inverse-surface': '#e4e1ed',
+        'inverse-on-surface': '#303038',
+        'background': '#13131b',
+        'on-background': '#e4e1ed',
+        'text-primary': '#e4e1ed',
+        'text-secondary': '#ccc3d8',
+        'text-muted': '#958da1',
+        'border': '#4a4455',
+        'outline': '#958da1',
+        'outline-variant': '#4a4455',
+        'border-subtle': '#1f1f27',
+        'error': '#ffb4ab',
+        'on-error': '#690005',
+        'error-container': '#93000a',
+        'on-error-container': '#ffdad6',
+        'success': '#22c55e',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'unit': '8px',
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '1.2', fontWeight: '700' }],
+        'display-lg-mobile': ['36px', { lineHeight: '1.25', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '1.25', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '1.25', fontWeight: '600' }],
+        'headline-sm': ['24px', { lineHeight: '1.3', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '1.3', fontWeight: '600' }],
+        'body-md': ['16px', { lineHeight: '1.5', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '1.5', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '1.5', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'fast': '150ms',
+        'standard': '250ms',
+      },
+      transitionTimingFunction: {
+        'fast': 'ease-out',
+        'standard': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .masonry-grid {
+            column-count: 2;
+            column-gap: 1rem;
+        }
+        .masonry-item {
+            break-inside: avoid;
+            margin-bottom: 1rem;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-lowest text-on-surface font-body antialiased min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 bg-surface/60 backdrop-blur-xl border-b border-outline-variant/10">
+<div class="flex items-center justify-between px-6 py-4 max-w-2xl mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="newspaper">newspaper</span>
+<h1 class="font-headline text-2xl font-bold tracking-tight">PulseWire</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-surface-container-highest rounded-full transition-colors">
+<span class="material-symbols-outlined text-on-surface" data-icon="search">search</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-2xl mx-auto px-6 pt-6">
+<!-- Prominent Search Bar -->
+<div class="relative mb-8">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-on-surface-variant/60" data-icon="search">search</span>
+</div>
+<input class="w-full bg-surface-container-high border-none rounded-full py-4 pl-12 pr-6 text-on-surface placeholder-on-surface-variant/40 focus:ring-2 focus:ring-primary/30 transition-all" placeholder="Search headlines, topics, reporters..." type="text">
+</div>
+<!-- Topic Tags Horizontal Scroll -->
+<div class="flex overflow-x-auto gap-3 mb-10 hide-scrollbar -mx-6 px-6">
+<button class="flex-shrink-0 px-6 py-2 rounded-full bg-primary text-on-primary font-medium text-sm">All</button>
+<button class="flex-shrink-0 px-6 py-2 rounded-full bg-surface-container-highest text-on-surface-variant font-medium text-sm hover:bg-surface-variant transition-colors">World</button>
+<button class="flex-shrink-0 px-6 py-2 rounded-full bg-surface-container-highest text-on-surface-variant font-medium text-sm hover:bg-surface-variant transition-colors">Tech &amp; AI</button>
+<button class="flex-shrink-0 px-6 py-2 rounded-full bg-surface-container-highest text-on-surface-variant font-medium text-sm hover:bg-surface-variant transition-colors">Markets</button>
+<button class="flex-shrink-0 px-6 py-2 rounded-full bg-surface-container-highest text-on-surface-variant font-medium text-sm hover:bg-surface-variant transition-colors">Climate</button>
+<button class="flex-shrink-0 px-6 py-2 rounded-full bg-surface-container-highest text-on-surface-variant font-medium text-sm hover:bg-surface-variant transition-colors">Culture</button>
+</div>
+<!-- Section 1: Breaking & Trending -->
+<section class="mb-12">
+<div class="flex items-center justify-between mb-6">
+<h2 class="font-headline text-2xl font-semibold text-on-surface">Breaking &amp; Trending</h2>
+<span class="text-primary text-sm font-medium">See All</span>
+</div>
+<div class="masonry-grid">
+<!-- Story 1 -->
+<div class="masonry-item relative group rounded-lg overflow-hidden bg-surface-container shadow-2xl">
+<img alt="Rainy city skyline at dusk" class="w-full object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrAZcCew5UUp2_npJXciH8CO35WoUfVUOhpTAHKc3kV4k5KMagouLhSNIgrKjMYv-iAmVzjYFEOCwI_f18zaLmwKzOkks4u9ulnlXxOIB7-tKMxDGEAJrxTWV3qaRGM8J66Czh0yoKd7fmD76kRHFi-4CHEzo4BjsP10Xcp0pHc32gDJreGzL-4Yoi0w6T43W_5m0OvDCxhylHnZj3qbis42diex13kqb6xh5ZowdOefMEUXn3o2cU4QyBwcpg" data-stitch-original-src="14191296ec351357===../../images/news_masonry_world.jpg">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<p class="font-headline text-lg font-bold leading-tight">Gridlock at Dawn</p>
+<p class="text-on-surface-variant text-xs mt-1">World • 12m ago</p>
+</div>
+</div>
+<!-- Story 2 -->
+<div class="masonry-item relative group rounded-lg overflow-hidden bg-surface-container shadow-2xl">
+<img alt="Financial trading terminal data lines" class="w-full object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrCHiZvgKyUD3CFS-eG3INB_tVVy_6hu3wkCxLbDd_-ZqW_ZCK8_eZB09KVyz35EJUumAIDrJxgRj8m1ISYEiq16LZykLPyw6Iq-KO6TEsu8Ib6auWz7GO5ihnkQt9wjnGL8aVTMvb8WPzDNnS4T0wK-ZcEO90YQlmiBbDmKtO7lKwVcc12I9H9kAmvAsu27sdNK-ne68iKi8e2ZAzj9q4ux4VFXoaII78vxfVhBRBcXqS6BxgoDSqVPy7F6rjlT" data-stitch-original-src="4dbe72bee9d6853e===../../images/news_masonry_markets.jpg">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<p class="font-headline text-lg font-bold leading-tight">Chipmaker Surge</p>
+<p class="text-on-surface-variant text-xs mt-1">Markets • 28m ago</p>
+</div>
+</div>
+<!-- Story 3 -->
+<div class="masonry-item relative group rounded-lg overflow-hidden bg-surface-container shadow-2xl">
+<img alt="Aerospace rocket on night launchpad" class="w-full object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrDzeUrUQWnA_akia9BhZOw4nt4bjv7KNW9iw0VDc1cGFzEpkwkrFJ4k-phzZRouLb3ujr8oUTwrCN5iqDoxB6Wt-_Fv_uM-g5tabqsrQ9M4y8sptdOAaF3Hg_P3g5qhNJ7l4ON3n4OUDh3uv1I_eX5wLNweMSKoj3aJC9RG1sUfXN8S3S1SYT6XXiaqD5mdigJpkpg-Kdnczkvs0mKw5f9r1D9VTvW856A5ybl6ce9KcTo_CT4btBegBcFEfw" data-stitch-original-src="0bf8b73f0e42534d===../../images/news_masonry_tech.jpg">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<p class="font-headline text-lg font-bold leading-tight">Orbital Transit</p>
+<p class="text-on-surface-variant text-xs mt-1">Tech • 1h ago</p>
+</div>
+</div>
+<!-- Story 4 -->
+<div class="masonry-item relative group rounded-lg overflow-hidden bg-surface-container shadow-2xl">
+<img alt="Offshore wind turbines in ocean mist" class="w-full object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrAn62nLzsEvRSxzD5rAHQugqnO8Ibz4JMy0jXN29zwV00vErNuieJfmAYP_nQsey9120OLEuLymdBO8oDhMT4Rq64PGFkz5C9BCi111Wss0dDarBoB7P_fWzX4kSEshZ7phC-6iLjFF1qP6vQHDhbPsFcgner0UobMg1M1X3vdv52fyDJXXVafbxOPrdDkCyA0q-wbI3lMrmGIYbCk_lKDT6HaG9IoxkDFT85RTTBfFdIrPWeYx4I9IRJ55W8o-qg" data-stitch-original-src="b6db6ae889105560===../../images/news_masonry_climate.jpg">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<p class="font-headline text-lg font-bold leading-tight">Metro Energy</p>
+<p class="text-on-surface-variant text-xs mt-1">Climate • 2h ago</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Morning Briefing -->
+<section class="mb-12">
+<div class="flex items-center justify-between mb-6">
+<h2 class="font-headline text-2xl font-semibold text-on-surface">Morning Briefing</h2>
+<span class="text-primary text-sm font-medium">See All</span>
+</div>
+<div class="grid grid-cols-1 gap-6">
+<!-- Editorial Card -->
+<div class="relative h-64 rounded-lg overflow-hidden group">
+<img alt="Modern newsroom desk at dawn" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-[2000ms]" src="https://lh3.googleusercontent.com/aida/ALJJyrCD9PRd1o0uMRc3ERZ9kRC75nXZv2ljMC1qxCd2tcrrz6Z8590HIYv5BpCTMVIc7XScwegLU8DB4glrf6kQmv_sshrx_Me4YD4TG_rc6pr5JfSkLq8CcbIRVmF-76qjtIKys4p7j8CqVtCwFSOsd_ptJl3-ubIswynzi4ZyvsU6CHb8ePfoZwilkfMT3jQvuF8piVfFELf9B59aeAeqwFwW0IHHwrSIJeRCRZVtpNa84vLtSgf6bHuS4KM26TI" data-stitch-original-src="0db6ae94d08d3ec8===../../images/news_briefing_hero.jpg">
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-lowest via-surface-container-lowest/40 to-transparent"></div>
+<div class="absolute inset-0 flex flex-col justify-center p-8">
+<span class="text-tertiary text-xs font-bold uppercase tracking-widest mb-2">Daily Digest</span>
+<h3 class="font-headline text-3xl font-bold max-w-[220px] leading-tight mb-4 text-white">The 5-Minute Brief</h3>
+<a href="../article-reader/ArticleReader.html" class="w-fit px-6 py-2 rounded-full bg-primary text-on-primary font-semibold text-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="article" style="font-variation-settings: &#39;FILL&#39; 1;">article</span>
+                            Read Now
+                        </a>
+</div>
+</div>
+<!-- Small Grid for Formats -->
+<div class="grid grid-cols-2 gap-4">
+<a href="../audio-player/AudioBriefing.html" class="bg-surface-container-high p-4 rounded-lg flex flex-col items-center text-center hover:bg-surface-variant transition-colors">
+<div class="w-12 h-12 rounded-full bg-tertiary/20 flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-tertiary" data-icon="podcasts">podcasts</span>
+</div>
+<p class="font-headline font-bold text-on-surface">Live Audio</p>
+<p class="text-on-surface-variant text-xs mt-1">6 Briefings</p>
+</a>
+<div class="bg-surface-container-high p-4 rounded-lg flex flex-col items-center text-center">
+<div class="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-primary" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<p class="font-headline font-bold text-on-surface">Deep Dives</p>
+<p class="text-on-surface-variant text-xs mt-1">8 Essays</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-md bg-surface-container-low/70 backdrop-blur-2xl border border-outline-variant/20 rounded-full px-8 py-4 z-50 shadow-2xl flex justify-between items-center">
+<a class="flex flex-col items-center gap-1 group" href="../ac654067009c49d993af12bbd3971747/index.html">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors" data-icon="newspaper">newspaper</span>
+<span class="text-[10px] font-medium text-on-surface-variant group-hover:text-primary tracking-wide">Feed</span>
+</a>
+<a class="flex flex-col items-center gap-1 relative" href="#">
+<div class="absolute -top-1 w-1 h-1 bg-primary rounded-full shadow-[0_0_8px_#d2bbff]"></div>
+<span class="material-symbols-outlined text-primary" data-icon="explore" style="font-variation-settings: &#39;FILL&#39; 1;">explore</span>
+<span class="text-[10px] font-medium text-primary tracking-wide">Discover</span>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="../profile/Profile.html">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors" data-icon="person">person</span>
+<span class="text-[10px] font-medium text-on-surface-variant group-hover:text-primary tracking-wide">Profile</span>
+</a>
+</nav>
+<!-- Floating Reaction Bar (Hybrid Contextual) -->
+<div class="fixed right-6 bottom-32 flex flex-col gap-4 z-40">
+<div class="flex flex-col items-center gap-1">
+<button class="w-12 h-12 rounded-full bg-surface-container-highest/80 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary transition-colors border border-outline-variant/10">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+<span class="text-[10px] text-on-surface-variant font-medium">Like</span>
+</div>
+<div class="flex flex-col items-center gap-1">
+<button class="w-12 h-12 rounded-full bg-surface-container-highest/80 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary transition-colors border border-outline-variant/10">
+<span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+</button>
+<span class="text-[10px] text-on-surface-variant font-medium">Save</span>
+</div>
+<div class="flex flex-col items-center gap-1">
+<button class="w-12 h-12 rounded-full bg-surface-container-highest/80 backdrop-blur-md flex items-center justify-center text-on-surface hover:text-primary transition-colors border border-outline-variant/10">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+</button>
+<span class="text-[10px] text-on-surface-variant font-medium">Share</span>
+</div>
+</div>
+</body></html>

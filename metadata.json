@@ -1,0 +1,6 @@
+{
+  "name": "PulseWire",
+  "description": "Real-time editorial news feed, discovery grid, article reader, and audio briefings",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,313 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>PulseWire - Silicon Shift</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config" data-stitch-original-src="b0a076167672e086===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#d2bbff',
+        'on-primary': '#3f008e',
+        'primary-hover': '#eaddff',
+        'primary-container': '#7c3aed',
+        'on-primary-container': '#ede0ff',
+        'primary-fixed': '#eaddff',
+        'primary-fixed-dim': '#d2bbff',
+        'on-primary-fixed': '#25005a',
+        'on-primary-fixed-variant': '#5a00c6',
+        'inverse-primary': '#732ee4',
+        'secondary': '#ddb7ff',
+        'on-secondary': '#490080',
+        'secondary-container': '#6f00be',
+        'on-secondary-container': '#d6a9ff',
+        'secondary-fixed': '#f0dbff',
+        'secondary-fixed-dim': '#c7c5d0',
+        'on-secondary-fixed': '#2c0051',
+        'on-secondary-fixed-variant': '#6900b3',
+        'tertiary': '#7bd0ff',
+        'on-tertiary': '#00354a',
+        'tertiary-container': '#006e95',
+        'on-tertiary-container': '#caeaff',
+        'tertiary-fixed': '#c4e7ff',
+        'tertiary-fixed-dim': '#7bd0ff',
+        'on-tertiary-fixed': '#001e2c',
+        'on-tertiary-fixed-variant': '#004c69',
+        'accent': '#7c3aed',
+        'neutral': '#1b1b23',
+        'surface': '#13131b',
+        'on-surface': '#e4e1ed',
+        'on-surface-variant': '#ccc3d8',
+        'surface-dim': '#13131b',
+        'surface-bright': '#393841',
+        'surface-variant': '#4a4455',
+        'surface-tint': '#d2bbff',
+        'surface-container-lowest': '#0d0d15',
+        'surface-container-low': '#1b1b23',
+        'surface-container': '#1f1f27',
+        'surface-container-high': '#292932',
+        'surface-container-highest': '#34343d',
+        'inverse-surface': '#e4e1ed',
+        'inverse-on-surface': '#303038',
+        'background': '#13131b',
+        'on-background': '#e4e1ed',
+        'text-primary': '#e4e1ed',
+        'text-secondary': '#ccc3d8',
+        'text-muted': '#958da1',
+        'border': '#4a4455',
+        'outline': '#958da1',
+        'outline-variant': '#4a4455',
+        'border-subtle': '#1f1f27',
+        'error': '#ffb4ab',
+        'on-error': '#690005',
+        'error-container': '#93000a',
+        'on-error-container': '#ffdad6',
+        'success': '#22c55e',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'unit': '8px',
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '1.2', fontWeight: '700' }],
+        'display-lg-mobile': ['36px', { lineHeight: '1.25', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '1.25', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '1.25', fontWeight: '600' }],
+        'headline-sm': ['24px', { lineHeight: '1.3', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '1.3', fontWeight: '600' }],
+        'body-md': ['16px', { lineHeight: '1.5', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '1.5', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '1.5', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'fast': '150ms',
+        'standard': '250ms',
+      },
+      transitionTimingFunction: {
+        'fast': 'ease-out',
+        'standard': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+<style>
+      .material-symbols-outlined {
+        display: inline-block;
+        width: 1em;
+        height: 1em;
+        line-height: 1 !important;
+        box-sizing: content-box;
+        overflow: hidden;
+        white-space: nowrap;
+        direction: ltr;
+        vertical-align: middle;
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body antialiased min-h-screen pb-32">
+<!-- Contextual Detail Header -->
+<header class="sticky top-0 z-50 bg-surface/60 backdrop-blur-xl border-b border-outline-variant/10">
+  <div class="flex items-center justify-between px-6 py-4 max-w-2xl mx-auto">
+    <a href="../ac654067009c49d993af12bbd3971747/index.html" class="p-2 -ml-2 hover:bg-surface-container-highest rounded-full transition-colors flex items-center justify-center" aria-label="Back to Feed">
+      <span class="material-symbols-outlined text-on-surface" data-icon="arrow_back">arrow_back</span>
+    </a>
+    <span class="text-xs font-semibold tracking-wide text-on-surface-variant uppercase tabular-nums">Tech • 4 min read</span>
+    <button id="bookmark-btn" type="button" class="p-2 -mr-2 hover:bg-surface-container-highest rounded-full transition-colors flex items-center justify-center" aria-label="Save story" aria-pressed="false">
+      <span class="material-symbols-outlined text-on-surface" data-icon="bookmark">bookmark</span>
+    </button>
+  </div>
+</header>
+
+<main class="max-w-2xl mx-auto px-6 pt-6 flex flex-col gap-8">
+  <!-- Story Header -->
+  <section class="flex flex-col gap-4">
+    <div class="inline-flex w-fit items-center px-3 py-1 rounded-full bg-surface-container-lowest/85 border border-tertiary/30">
+      <span class="text-[10px] font-bold tracking-widest text-tertiary uppercase">Breaking • Tech</span>
+    </div>
+    <h1 class="font-headline text-4xl font-bold leading-tight tracking-tight text-on-surface text-balance">
+      Silicon Shift: Photonic Chips Shatter Neural Compute Benchmarks
+    </h1>
+    <div class="flex items-center justify-between gap-4 pt-1">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-full bg-primary/20 border border-primary/30 flex items-center justify-center text-primary font-headline font-bold text-xs flex-shrink-0">
+          EV
+        </div>
+        <div>
+          <p class="text-sm font-semibold text-on-surface leading-tight">Elena Vance</p>
+          <p class="text-xs text-on-surface-variant tabular-nums">Senior Tech Correspondent • 14m ago</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hero Photography -->
+  <figure class="flex flex-col gap-2">
+    <div class="rounded-lg overflow-hidden bg-surface-container border border-outline-variant/15">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCLEwn3wmSWPVBODNlMecTApJgumX_pFg48C_PjLFyGrcbCz75kGc8RGhywVpVVECTmIIlK81vgqLdmYEWJb9prrphSV390MDd3ljr0EKbHT85OWmAtet64pXHSX3ox3UkTNwhY095Omm8knNjkr3ZNLXe4Q62f1FNIEUkxFe--mq88h7soVPIR2-vWdULCw8NEp_NPxWwFJC7XIOfnFSuO19QJK1bj7yCqKS_J-iSAOfdqUXVYCsRZlQ" alt="Quantum photonic compute corridor" class="w-full h-64 object-cover" data-stitch-original-src="a98b7b41d0fc6aee===../../images/news_feed_hero.jpg">
+    </div>
+    <figcaption class="text-xs text-on-surface-variant px-1">
+      Optical interconnect racks inside the Zurich photonic compute facility during overnight benchmark trials.
+    </figcaption>
+  </figure>
+
+  <!-- Inline Audio Briefing Player -->
+  <section class="bg-surface-container rounded-lg p-4 border border-outline-variant/15 flex items-center gap-4">
+    <button id="audio-play-btn" type="button" class="w-11 h-11 rounded-full bg-primary text-on-primary flex items-center justify-center flex-shrink-0 transition-transform active:scale-95" aria-label="Play audio brief">
+      <span id="audio-play-icon" class="material-symbols-outlined text-2xl" data-icon="play_arrow" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+    </button>
+    <div class="flex-1 min-w-0 flex flex-col gap-2">
+      <div class="flex items-center justify-between gap-2">
+        <span class="text-xs font-semibold text-on-surface">Listen to Audio Brief</span>
+        <span class="text-xs text-on-surface-variant tabular-nums">03:42</span>
+      </div>
+      <div class="w-full h-1.5 rounded-full bg-surface-container-highest overflow-hidden">
+        <div class="w-1/3 h-full rounded-full bg-primary"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Takeaways -->
+  <section class="bg-surface-container-high rounded-lg p-5 border border-outline-variant/15 flex flex-col gap-3">
+    <span class="text-[10px] font-bold tracking-widest text-tertiary uppercase">Key Takeaways</span>
+    <ul class="flex flex-col gap-2.5 text-sm text-on-surface leading-relaxed">
+      <li class="flex items-start gap-2.5">
+        <span class="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0"></span>
+        <span>Optical matrix multiplication cuts inference power draw by 68% compared to flagship silicon GPUs.</span>
+      </li>
+      <li class="flex items-start gap-2.5">
+        <span class="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0"></span>
+        <span>Three hyperscale cloud providers have reserved initial wafer runs for Q3 regional cluster rollouts.</span>
+      </li>
+      <li class="flex items-start gap-2.5">
+        <span class="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0"></span>
+        <span>Standardized optical packaging allows drop-in integration with existing liquid-cooled server racks.</span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Article Body -->
+  <article class="flex flex-col gap-5 text-base leading-relaxed text-on-surface/90 max-w-prose">
+    <p class="text-pretty">
+      Inside a dimly lit testbed outside Zurich, engineers spent the past six months routing laser pulses through hair-thin silicon nitride waveguides. Overnight, their latest benchmark results sent ripples through the semiconductor sector: a commercial photonic co-processor sustained sub-millisecond transformer inference at less than a third of the thermal envelope of conventional copper-wired accelerators.
+    </p>
+    <p class="text-pretty">
+      For decades, moving electrons across dense silicon traces has been the silent bottleneck of high-performance computing. As model parameter counts climbed into the trillions, data centers began spending more energy shuffling weights between memory banks than performing actual arithmetic.
+    </p>
+    <blockquote class="bg-surface-container rounded-lg p-5 border border-outline-variant/15 flex flex-col gap-2">
+      <span class="material-symbols-outlined text-primary text-2xl" data-icon="format_quote">format_quote</span>
+      <p class="font-headline text-lg font-medium text-on-surface leading-snug text-pretty">
+        “Light doesn’t heat up a copper trace. Once you compute in the optical domain, latency stops scaling with rack distance.”
+      </p>
+      <cite class="text-xs text-on-surface-variant not-italic">Dr. Henrik Lindqvist, Chief Photonics Architect</cite>
+    </blockquote>
+    <p class="text-pretty">
+      Supply-chain analysts note that packaging yields—long the Achilles&#39; heel of integrated photonics—crossed 91% in pilot fabrication this quarter. With cloud operators racing to meet regional energy caps, optical interconnects are shifting from lab curiosity to core infrastructure.
+    </p>
+  </article>
+
+  <!-- Related Stories -->
+  <section class="flex flex-col gap-4 pt-2">
+    <div class="flex items-center justify-between">
+      <h2 class="font-headline text-xl font-semibold text-on-surface">Related Coverage</h2>
+      <a href="../fc5f1087d4e6417594023bcdac2741c1/index.html" class="text-primary text-sm font-medium">Discover More</a>
+    </div>
+    <div class="grid grid-cols-2 gap-4 items-stretch">
+      <a href="#" class="relative rounded-lg overflow-hidden bg-surface-container group h-44 block">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCHiZvgKyUD3CFS-eG3INB_tVVy_6hu3wkCxLbDd_-ZqW_ZCK8_eZB09KVyz35EJUumAIDrJxgRj8m1ISYEiq16LZykLPyw6Iq-KO6TEsu8Ib6auWz7GO5ihnkQt9wjnGL8aVTMvb8WPzDNnS4T0wK-ZcEO90YQlmiBbDmKtO7lKwVcc12I9H9kAmvAsu27sdNK-ne68iKi8e2ZAzj9q4ux4VFXoaII78vxfVhBRBcXqS6BxgoDSqVPy7F6rjlT" alt="Financial trading terminal" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-stitch-original-src="4dbe72bee9d6853e===../../images/news_masonry_markets.jpg">
+        <div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/40 to-transparent"></div>
+        <div class="absolute bottom-3 left-3 right-3">
+          <p class="font-headline text-base font-bold leading-tight text-on-surface">Chipmaker Surge</p>
+          <p class="text-on-surface-variant text-xs mt-1">Markets • 28m ago</p>
+        </div>
+      </a>
+      <a href="#" class="relative rounded-lg overflow-hidden bg-surface-container group h-44 block">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDzeUrUQWnA_akia9BhZOw4nt4bjv7KNW9iw0VDc1cGFzEpkwkrFJ4k-phzZRouLb3ujr8oUTwrCN5iqDoxB6Wt-_Fv_uM-g5tabqsrQ9M4y8sptdOAaF3Hg_P3g5qhNJ7l4ON3n4OUDh3uv1I_eX5wLNweMSKoj3aJC9RG1sUfXN8S3S1SYT6XXiaqD5mdigJpkpg-Kdnczkvs0mKw5f9r1D9VTvW856A5ybl6ce9KcTo_CT4btBegBcFEfw" alt="Aerospace rocket on launchpad" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-stitch-original-src="0bf8b73f0e42534d===../../images/news_masonry_tech.jpg">
+        <div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/40 to-transparent"></div>
+        <div class="absolute bottom-3 left-3 right-3">
+          <p class="font-headline text-base font-bold leading-tight text-on-surface">Orbital Transit</p>
+          <p class="text-on-surface-variant text-xs mt-1">Tech • 1h ago</p>
+        </div>
+      </a>
+    </div>
+  </section>
+</main>
+
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-md bg-surface-container-low/70 backdrop-blur-2xl border border-outline-variant/20 rounded-full px-8 py-4 z-50 shadow-2xl flex justify-between items-center">
+  <a class="flex flex-col items-center gap-1 group" href="../ac654067009c49d993af12bbd3971747/index.html">
+    <span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors" data-icon="newspaper">newspaper</span>
+    <span class="text-[10px] font-medium text-on-surface-variant group-hover:text-primary tracking-wide">Feed</span>
+  </a>
+  <a class="flex flex-col items-center gap-1 group" href="../fc5f1087d4e6417594023bcdac2741c1/index.html">
+    <span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors" data-icon="explore">explore</span>
+    <span class="text-[10px] font-medium text-on-surface-variant group-hover:text-primary tracking-wide">Discover</span>
+  </a>
+  <a class="flex flex-col items-center gap-1 group" href="../profile/Profile.html">
+    <span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors" data-icon="person">person</span>
+    <span class="text-[10px] font-medium text-on-surface-variant group-hover:text-primary tracking-wide">Profile</span>
+  </a>
+</nav>
+
+<script>
+  var bookmarkBtn = document.getElementById('bookmark-btn');
+  if (bookmarkBtn) {
+    bookmarkBtn.addEventListener('click', function() {
+      var pressed = bookmarkBtn.getAttribute('aria-pressed') === 'true';
+      var next = !pressed;
+      bookmarkBtn.setAttribute('aria-pressed', String(next));
+      var icon = bookmarkBtn.querySelector('.material-symbols-outlined');
+      if (next) {
+        icon.classList.remove('text-on-surface');
+        icon.classList.add('text-primary');
+        icon.style.fontVariationSettings = "'FILL' 1";
+      } else {
+        icon.classList.remove('text-primary');
+        icon.classList.add('text-on-surface');
+        icon.style.fontVariationSettings = "'FILL' 0";
+      }
+    });
+  }
+
+  var audioBtn = document.getElementById('audio-play-btn');
+  var audioIcon = document.getElementById('audio-play-icon');
+  if (audioBtn && audioIcon) {
+    var playing = false;
+    audioBtn.addEventListener('click', function() {
+      playing = !playing;
+      audioIcon.textContent = playing ? 'pause' : 'play_arrow';
+    });
+  }
+</script>
+
+
+</body></html>
